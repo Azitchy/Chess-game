@@ -21,7 +21,7 @@ class ChessMasterArena extends StatelessWidget {
     final appState = Provider.of<AppStateProvider>(context);
 
     return MaterialApp(
-      title: 'Chess Master Arena',
+      title: 'Chess Master Game',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
